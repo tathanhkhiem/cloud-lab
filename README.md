@@ -10,3 +10,4 @@
 ## Nội dung
 
 Dự án thực hành Cloud Lab.
+Updated for Lab 4
